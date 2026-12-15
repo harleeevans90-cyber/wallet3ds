@@ -24,6 +24,7 @@ AccessControlInfo:
   ReleaseKernelMajor            : "02"
   ReleaseKernelMinor            : "33"
   UseExtSaveData                : false
+  HandleTableSize               : 0x200
   FileSystemAccess:
     - DirectSdmc
   IdealProcessor                : 0
